@@ -123,6 +123,10 @@
           }
         }
       }
-    }},
-  "defaultProject": "Okta-OIE-Spike-UI"
+    }
+  },
+  "defaultProject": "Okta-OIE-Spike-UI",
+  "cli": {
+    "analytics": false
+  }
 }
